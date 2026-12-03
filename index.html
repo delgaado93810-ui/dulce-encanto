@@ -1,1058 +1,323 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dulce Tentación | Fresas y Postres</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulce Encanto | Repostería</title>
+  <meta name="description" content="Dulce Encanto, tortas, cupcakes y postres hechos con amor.">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-body {
-    background: #fff7f7;
-    color: #713d4c;
-}
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fffaf8;
+      color: #563d42;
+    }
 
-header {
-    background: #f9dce4;
-    padding: 25px 10px;
-    text-align: center;
-}
-
-.logo {
-    font-family: Georgia, serif;
-    font-size: 35px;
-    color: #bd405c;
-    margin-bottom: 20px;
-}
-
-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-nav button {
-    border: none;
-    background: transparent;
-    color: #713d4c;
-    font-weight: bold;
-    font-size: 15px;
-    cursor: pointer;
-    padding: 10px;
-}
-
-nav button:hover {
-    color: #e34c70;
-}
-
-.pagina {
-    display: none;
-    min-height: 65vh;
-}
-
-.pagina.activa {
-    display: block;
-}
-
-.inicio {
-    text-align: center;
-    padding: 100px 20px;
-    background: linear-gradient(135deg,#fce1e8,#fff4f5,#f8cbd7);
-}
-
-.inicio h1 {
-    font-family: Georgia, serif;
-    font-size: 46px;
-    color: #b83f5b;
-    margin-bottom: 20px;
-}
-
-.inicio p {
-    font-size: 18px;
-    margin-bottom: 25px;
-    line-height: 1.7;
-}
-
-.btn {
-    background: #d84d70;
-    color: white;
-    border: none;
-    border-radius: 30px;
-    padding: 14px 25px;
-    cursor: pointer;
-    font-size: 15px;
-    display: inline-block;
-}
-
-.btn:hover {
-    background: #a92f50;
-}
-
-.contenedor {
-    padding: 55px 20px;
-    text-align: center;
-    max-width: 1100px;
-    margin: auto;
-}
-
-h2 {
-    font-family: Georgia, serif;
-    font-size: 34px;
-    color: #bd405c;
-    margin-bottom: 25px;
-}
-
-h3 {
-    color: #bd405c;
-    margin-bottom: 12px;
-}
-
-.contenedor p {
-    line-height: 1.8;
-}
-
-.subtitulo {
-    margin-top: 45px;
-    font-family: Georgia, serif;
-    color: #bd405c;
-    font-size: 27px;
-}
-
-.tarjetas {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
-    gap: 22px;
-    margin-top: 30px;
-}
-
-.tarjeta {
-    background: white;
-    padding: 30px 20px;
-    border-radius: 18px;
-    box-shadow: 0 4px 15px #00000012;
-    border: 1px solid #f7e1e6;
-}
-
-.icono {
-    font-size: 48px;
-    margin-bottom: 15px;
-}
-
-.tarjeta p {
-    line-height: 1.6;
-}
-
-.precio {
-    font-size: 20px;
-    color: #d84d70;
-    font-weight: bold;
-}
-
-.lista {
-    max-width: 750px;
-    margin: auto;
-    background: white;
-    padding: 20px;
-    border-radius: 18px;
-    box-shadow: 0 4px 15px #00000012;
-}
-
-.item {
-    display: flex;
-    justify-content: space-between;
-    padding: 20px 10px;
-    border-bottom: 1px solid #f5dce3;
-    gap: 10px;
-}
-
-.item:last-child {
-    border: none;
-}
-
-form {
-    max-width: 500px;
-    margin: 30px auto;
-    background: white;
-    padding: 25px;
-    border-radius: 18px;
-    box-shadow: 0 4px 15px #00000012;
-}
-
-input, textarea, select {
-    width: 100%;
-    padding: 14px;
-    margin: 10px 0;
-    border: 1px solid #edc2cf;
-    border-radius: 10px;
-    font-size: 15px;
-}
-
-textarea {
-    height: 110px;
-}
-
-footer {
-    background: #f9dce4;
-    padding: 25px;
-    text-align: center;
-    margin-top: 35px;
-    line-height: 1.8;
-}
-
-@media(max-width:600px) {
-    .inicio h1 {
-        font-size: 32px;
+    header {
+      background: #f8dce2;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
     }
 
     .logo {
-        font-size: 28px;
+      font-family: Georgia, serif;
+      font-size: 29px;
+      color: #a64d68;
+      font-weight: bold;
     }
 
-    nav {
-        gap: 3px;
+    nav a {
+      color: #714653;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 600;
     }
 
-    nav button {
-        font-size: 13px;
-        padding: 8px;
+    nav a:hover {
+      color: #c45d7d;
     }
 
-    .item {
-        font-size: 14px;
+    .hero {
+      min-height: 490px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 70px 20px;
+      background:
+        linear-gradient(rgba(75,35,45,.42), rgba(75,35,45,.42)),
+        url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=85') center/cover;
+      color: white;
     }
-}
-</style>
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(40px, 7vw, 65px);
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #bd6681;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      background: #91445e;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .titulo {
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: 36px;
+      color: #a64d68;
+      margin-bottom: 15px;
+    }
+
+    .subtitulo {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #886c72;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+    }
+
+    .producto {
+      background: white;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(100,50,60,.10);
+      transition: .3s;
+    }
+
+    .producto:hover {
+      transform: translateY(-7px);
+    }
+
+    .producto img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .producto-info {
+      padding: 22px;
+      text-align: center;
+    }
+
+    .producto h3 {
+      color: #a64d68;
+      font-family: Georgia, serif;
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    .producto p {
+      color: #806c70;
+      margin-bottom: 14px;
+    }
+
+    .precio {
+      color: #b04e70;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .nosotros {
+      background: #fbe9ec;
+      text-align: center;
+    }
+
+    .nosotros p {
+      max-width: 750px;
+      margin: auto;
+      line-height: 1.9;
+      font-size: 17px;
+    }
+
+    .valores {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 35px;
+      margin-top: 35px;
+    }
+
+    .valor {
+      font-size: 18px;
+      font-weight: bold;
+      color: #a64d68;
+    }
+
+    .contacto {
+      text-align: center;
+    }
+
+    .contacto p {
+      margin: 15px 0 25px;
+      line-height: 1.8;
+    }
+
+    footer {
+      background: #754653;
+      color: white;
+      text-align: center;
+      padding: 28px 15px;
+      line-height: 1.8;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">🍓 Dulce Tentación 🍓</div>
-
+  <header>
+    <div class="logo">Dulce Encanto ♡</div>
     <nav>
-        <button onclick="mostrar('inicio')">Inicio</button>
-        <button onclick="mostrar('galeria')">Galería</button>
-        <button onclick="mostrar('productos')">Productos</button>
-        <button onclick="mostrar('precios')">Precios</button>
-        <button onclick="mostrar('nosotros')">Nosotros</button>
-        <button onclick="mostrar('contacto')">Contacto</button>
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
     </nav>
-</header>
+  </header>
 
-<!-- INICIO -->
-<section id="inicio" class="pagina activa">
-
-    <div class="inicio">
-        <h1>Un dulce momento de felicidad 🍓</h1>
-
-        <p>
-            Deliciosas fresas con crema, copas dulces,
-            mini postres y muchas delicias preparadas
-            con amor para endulzar tus días.
-        </p>
-
-        <button class="btn" onclick="mostrar('productos')">
-            Descubre nuestros productos
-        </button>
+  <section class="hero" id="inicio">
+    <div>
+      <h1>Dulce Encanto</h1>
+      <p>Pequeños momentos, grandes dulzuras.</p>
+      <p>Endulzamos tus días con amor y creatividad.</p>
+      <a href="#productos" class="btn">Ver nuestros productos</a>
     </div>
+  </section>
 
-    <div class="contenedor">
-        <h2>Bienvenidos a Dulce Tentación</h2>
+  <section id="productos">
+    <h2 class="titulo">Nuestro catálogo</h2>
+    <p class="subtitulo">Delicias preparadas especialmente para ti ♡</p>
 
-        <p>
-            Somos un emprendimiento dedicado a la elaboración
-            y comercialización de fresas con crema y diferentes
-            postres. Nuestro propósito es ofrecer productos
-            deliciosos, frescos y de excelente calidad,
-            brindando momentos especiales a nuestros clientes.
-        </p>
+    <div class="productos">
 
-        <br>
-
-        <button class="btn" onclick="mostrar('nosotros')">
-            Conoce nuestro emprendimiento
-        </button>
-    </div>
-</section>
-
-<!-- GALERIA -->
-<section id="galeria" class="pagina">
-    <div class="contenedor">
-
-        <h2>Nuestra Galería 🍓</h2>
-        <p>Una dulce variedad de sabores y presentaciones.</p>
-
-        <div class="tarjetas">
-
-            <div class="tarjeta">
-                <div class="icono">🍓</div>
-                <h3>Fresas con crema</h3>
-                <p>Fresas frescas acompañadas de deliciosa crema y toppings.</p>
-            </div>
-
-            <div class="tarjeta">
-                <div class="icono">🍫</div>
-                <h3>Fresas con chocolate</h3>
-                <p>Una combinación perfecta para los amantes del chocolate.</p>
-            </div>
-
-            <div class="tarjeta">
-                <div class="icono">🍰</div>
-                <h3>Postres especiales</h3>
-                <p>Tres leches, Oreo, chocolate, maracuyá y napoleón.</p>
-            </div>
-
-            <div class="tarjeta">
-                <div class="icono">🧁</div>
-                <h3>Mini postres</h3>
-                <p>Pequeñas porciones de diferentes sabores y texturas.</p>
-            </div>
-
-            <div class="tarjeta">
-                <div class="icono">🍨</div>
-                <h3>Copas dulces</h3>
-                <p>Copas de fresas, Oreo, brownie y combinaciones especiales.</p>
-            </div>
-
-            <div class="tarjeta">
-                <div class="icono">🍪</div>
-                <h3>Delicias adicionales</h3>
-                <p>Brownies, galletas, fresas cubiertas y toppings.</p>
-            </div>
-
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Torta de chocolate">
+        <div class="producto-info">
+          <h3>Tortas</h3>
+          <p>Deliciosas tortas para celebrar tus momentos especiales.</p>
+          <div class="precio">Desde $35.000</div>
         </div>
-    </div>
-</section>
+      </div>
 
-<!-- PRODUCTOS -->
-<section id="productos" class="pagina">
-    <div class="contenedor">
-
-        <h2>Nuestros Productos 💗</h2>
-
-        <h3 class="subtitulo">🍓 Fresas con crema</h3>
-
-        <div class="tarjetas">
-
-
-            <div class="tarjeta">
-
-                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp0GTpMWFqrbLuuUP7pM521eXsiyVHr9FNuwMHRARj_822oh_jNjyOwdw&s=10" alt="Fresas con crema">
-
-                <div class="icono">🍓</div>
-                <h3>Fresas con crema tradicional</h3>
-                <p>Fresas frescas, crema y queso.</p>
-                <br>
-                <span class="precio">$5.000</span>
-            </div>
-
-                
-            <div class="tarjeta">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVAQx3oyw6hGkLGS3bmwrt6-Z2mRataVdm4Pys1uSFFPSQbfBc415JB08&s=10" alt="Fresas con Milo">
-
-            
-                <div class="icono">🍫</div>
-                <h3>Fresas con Milo</h3>
-                <p>Fresas, crema y un delicioso toque de Milo.</p>
-                <br>
-                <span class="precio">$6.000</span>
-            </div>
-
-            <div class="tarjeta">
-
-                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJaH2X2RGd0zfLmHeHt5P5EUIBlAkYZzrFEF8qXexFpheh7CLv5O16Uw-M&s=10" alt="Fresas con Oreo">
-
-                <div class="icono">🍪</div>
-                <h3>Fresas con Oreo</h3>
-                <p>Fresas, crema y galletas Oreo trituradas.</p>
-                <br>
-                <span class="precio">Consultar</span>
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="https://ananassa.co/wp-content/uploads/2025/05/IMG_7325-rotated.jpg" alt="Fresas con chocolate">
-
-                <div class="icono">🍫</div>
-                <h3>Fresas con chocolate</h3>
-                <p>Fresas bañadas en chocolate delicioso.</p>
-                <br>
-                <span class="precio">Consultar</span>
-            </div>
-
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Cupcakes decorados">
+        <div class="producto-info">
+          <h3>Cupcakes</h3>
+          <p>Pequeñas delicias con decoraciones encantadoras.</p>
+          <div class="precio">Desde $5.000</div>
         </div>
+      </div>
 
-        <h3 class="subtitulo">🍰 Tipos de postres</h3>
-
-        <div class="tarjetas">
-
-        
-            <div class="tarjeta">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa7ZOX5X7NBZ5lBcFor2tjlKCAdgN4KPjv9VBxoT7xaSLQoRU7q-nUGj-4&s=10" alt="Postre tres leches">
-
-                <div class="icono">🍰</div>
-                <h3>Postre tres leches</h3>
-                <p>Bizcocho suave bañado en una mezcla de tres leches.</p>
-                <br>
-                <span class="precio">Consultar</span>
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxC4tmXbMyMasqGajyo4bl9T8c7bD8FfrOa9T_G8uWOZeoac-7cIybgxye&s=10" alt="Postre Oreo">
-
-                <div class="icono">🍪</div>
-                <h3>Postre de Oreo</h3>
-                <p>Capas cremosas con galletas Oreo.</p>
-                <br>
-                <span class="precio">Consultar</span>
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="https://adoromicocina.com/wp-content/uploads/2025/03/vaso-de-cafe-y-dulce-de-leche2-500x500.webp" alt="Postre chocolate">
-
-                <div class="icono">🍫</div>
-                <h3>Postre de chocolate</h3>
-                <p>Postre suave y cremoso con sabor a chocolate.</p>
-                <br>
-                <span class="precio">$7.000</span>
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2fFPF6reAu7-e16jpx8pN10HnrzfeKsZlbk75bKel-2o_5fws9kanLkj-&s=10" alt="Postre maracuyá">
-
-                <div class="icono">🥭</div>
-                <h3>Postre de maracuyá</h3>
-                <p>Una combinación refrescante de dulce y ácido.</p>
-                <br>
-                <span class="precio">Consultar</span>
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTML_KUCrVX5E_G-FENZrI5vLg6w-M224NXVBjrdbjiE8jx77vpp851lN71&s=10" alt="Postre napoleón">
-
-                <div class="icono">🍮</div>
-                <h3>Postre napoleón</h3>
-                <p>Capas de crema y galletas con una textura deliciosa.</p>
-                <br>
-                <span class="precio">Consultar</span>
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp46Et0Td-8pGdR9qLC4l9PEgAfzgi2n7smSVyCJHDVIZQZNNIZUoTwYgf&s=10" alt="Postre fresa">
-
-                <div class="icono">🍓</div>
-                <h3>Postre de fresa</h3>
-                <p>Deliciosa preparación cremosa con sabor a fresa.</p>
-                <br>
-                <span class="precio">Consultar</span>
-            </div>
-
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Postre dulce">
+        <div class="producto-info">
+          <h3>Postres</h3>
+          <p>Sabores irresistibles para alegrar tu día.</p>
+          <div class="precio">Desde $8.000</div>
         </div>
+      </div>
 
-        <h3 class="subtitulo">🍨 Copas dulces</h3>
-
-        <div class="tarjetas">
-
-            <div class="tarjeta">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLloQvaISgne3JYOn2_vCCB3AE9OYujXX2331alJH1iTDWuajaQNkZh40&s=10" alt="Copa de fresas">
-
-                <div class="icono">🍓</div>
-                <h3>Copa de fresas</h3>
-                <p>Fresas frescas, crema y toppings al gusto.</p>
-                <br>
-                <span class="precio">$8.000</span>
-            </div>
-
-            <div class="tarjeta">
-
-                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFDpKSV1Sari44yZaXh8OglZNXm7vjLx-uqfSCyPD-baemPDEmkYkFynZ_&s=10" alt="Copa Oreo">
-
-                <div class="icono">🍪</div>
-                <h3>Copa Oreo</h3>
-                <p>Capas de crema, Oreo y deliciosos complementos.</p>
-                <br>
-                <span class="precio">Consultar</span>
-            </div>
-
-            <div class="tarjeta">
-
-                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSysNHtKeGkS3gPcgtaONLts-ZgC3DFR_HZIRIOzBBxHFlPl8cuY3KfQ2A&s=10" alt="Copa brownie">
-
-                <div class="icono">🍫</div>
-                <h3>Copa de brownie</h3>
-                <p>Brownie, crema, chocolate y toppings.</p>
-                <br>
-                <span class="precio">Consultar</span>
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrQzDBa1l84Y47Dv5ygKuAtU8XIk0oZRDGTod5R4h64ngO6Qyt5IKdXgTz&s=10" alt="Copa especial">
-
-                <div class="icono">🍨</div>
-                <h3>Copa especial de la casa</h3>
-                <p>Una mezcla de diferentes sabores y texturas.</p>
-                <br>
-                <span class="precio">$8.000</span>
-            </div>
-
-        <div class="tarjeta">
-
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcJ3wXxweIu75dLRmW8dzP2iifM-SeSAwDd9aNM59OJdYE8cW4wNnStcM&s=10" alt="Mini tres leches">
-
-    <div class="icono">🧁</div>
-    <h3>Mini tres leches</h3>
-    <p>Pequeña porción de bizcocho suave y cremoso.</p>
-    <br>
-    <span class="precio">Consultar</span>
-</div>
-
-
-<div class="tarjeta">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmecXVvUmY3QqPglmptPkPfOPyJIwz1Xs0yR9w676NxMX1ZsKyJquSIjo&s=10" alt="Mini cheesecake">
-    <div class="icono">🍓</div>
-    <h3>Mini cheesecake</h3>
-    <p>Pequeño pastel de queso con cubierta de fresa.</p>
-    <br>
-    <span class="precio">Consultar</span>
-</div>
-
-
-<div class="tarjeta">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaRvqFbLsSz2coM7C_vhvEz4bkL0ulSj86hj2c8NF1ZvMKvgh7bi81Jksg&s=10" alt="Mini mousse de chocolate">
-    <div class="icono">🍫</div>
-    <h3>Mini mousse de chocolate</h3>
-    <p>Textura suave y esponjosa con sabor a chocolate.</p>
-    <br>
-    <span class="precio">Consultar</span>
-</div>
-
-
-<div class="tarjeta">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoKaobCEuLy6y1fqzvMXcZzafF76NSbXTjb1LAEb6UysIe0sFclcwW-ZI&s=10" alt="Mini mousse de maracuyá">
-    <div class="icono">🥭</div>
-    <h3>Mini mousse de maracuyá</h3>
-    <p>Una pequeña delicia refrescante y cremosa.</p>
-    <br>
-    <span class="precio">Consultar</span>
-</div>
-
-
-<div class="tarjeta">
-    <img src="https://cloudfront-us-east-1.images.arcpublishing.com/infobae/XE6QYIAMY5FAJJRLMKB5ETZKKU.jpg" alt="Mini postre de Oreo">
-    <div class="icono">🍪</div>
-    <h3>Mini postre de Oreo</h3>
-    <p>Capas de crema y galleta en una presentación pequeña.</p>
-    <br>
-    <span class="precio">Consultar</span>
-</div>
-
-
-<div class="tarjeta">
-    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500" alt="Brownies">
-    <div class="icono">🍫</div>
-    <h3>Brownies</h3>
-    <p>Bizcochos de chocolate suaves y deliciosos.</p>
-    <br>
-    <span class="precio">Consultar</span>
-</div>
-
-
-<div class="tarjeta">
-    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500" alt="Galletas dulces">
-    <div class="icono">🍪</div>
-    <h3>Galletas dulces</h3>
-    <p>Galletas para acompañar tus postres favoritos.</p>
-    <br>
-    <span class="precio">Consultar</span>
-</div>
-
-
-<div class="tarjeta">
-    <img src="https://i.pinimg.com/736x/ae/53/d3/ae53d35332f31f6c0d6899857e65c157.jpg" alt="Fresas cubiertas">
-    <div class="icono">🍓</div>
-    <h3>Fresas cubiertas</h3>
-    <p>Fresas bañadas en chocolate y decoradas.</p>
-    <br>
-    <span class="precio">Consultar</span>
-</div>
-
-
-<div class="tarjeta">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz13AW8zsUF1-q1PUFdgj7Pgls99P9XaI8peWbF0x8XkABb6damVnqSFjd&s=10" alt="Toppings adicionales">
-    <div class="icono">🍬</div>
-    <h3>Toppings adicionales</h3>
-    <p>Oreo, Milo, chispas de chocolate y otros complementos.</p>
-    <br>
-    <span class="precio">Consultar</span>
-</div>
-
-</section>
-
-<!-- PRECIOS -->
-<section id="precios" class="pagina">
-    <div class="contenedor">
-
-        <h2>Lista de Precios 🍓</h2>
-        <p>Disfruta de nuestros productos a precios especiales.</p>
-
-        <br>
-
-        <div class="lista">
-
-            <div class="item">
-                <h3>Fresas con crema tradicional</h3>
-                <span class="precio">$5.000</span>
-            </div>
-
-            <div class="item">
-                <h3>Fresas con Milo</h3>
-                <span class="precio">$6.000</span>
-            </div>
-
-            <div class="item">
-                <h3>Postre de chocolate</h3>
-                <span class="precio">$7.000</span>
-            </div>
-
-            <div class="item">
-                <h3>Copa de fresas</h3>
-                <span class="precio">$8.000</span>
-            </div>
-
-            <div class="item">
-                <h3>Copa especial de la casa</h3>
-                <span class="precio">$8.000</span>
-            </div>
-
-            <div class="item">
-                <h3>Otros postres, mini postres y delicias</h3>
-                <span class="precio">Consultar</span>
-            </div>
-
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=700&q=80" alt="Galletas decoradas">
+        <div class="producto-info">
+          <h3>Galletas</h3>
+          <p>Galletas dulces y decoradas para compartir.</p>
+          <div class="precio">Desde $3.000</div>
         </div>
-
-        <p style="margin-top:25px">
-            Precios sujetos a cambios según la presentación.
-            Consulta nuestros precios para productos especiales.
-        </p>
-
-        <br>
-
-        <button class="btn" onclick="mostrar('contacto')">
-            Realizar un pedido
-        </button>
+      </div>
 
     </div>
-</section>
+  </section>
 
-<!-- NOSOTROS -->
-<section id="nosotros" class="pagina">
-    <div class="contenedor">
+  <section class="nosotros" id="nosotros">
+    <h2 class="titulo">Sobre nosotros</h2>
+    <p>
+      En Dulce Encanto creemos que cada momento merece algo especial.
+      Somos una repostería dedicada a preparar tortas, cupcakes,
+      postres y galletas con mucho amor, creatividad y dedicación.
+      Nuestro propósito es compartir dulzura y felicidad en cada bocado.
+    </p>
 
-        <h2>Sobre Nuestro Emprendimiento 🌸</h2>
-
-        <p>
-            Dulce Tentación es un emprendimiento que nace
-            de la iniciativa de ofrecer fresas con crema,
-            copas dulces, mini postres y diferentes delicias,
-            elaborados con dedicación, creatividad y amor.
-        </p>
-
-        <div class="tarjetas">
-
-            <div class="tarjeta">
-                <div class="icono">🎯</div>
-                <h3>Misión</h3>
-                <p>
-                    Elaborar y comercializar fresas con crema
-                    y postres de excelente calidad, ofreciendo
-                    productos frescos, deliciosos y accesibles
-                    para satisfacer los gustos de nuestros clientes.
-                </p>
-            </div>
-
-            <div class="tarjeta">
-                <div class="icono">🌟</div>
-                <h3>Visión</h3>
-                <p>
-                    Ser un emprendimiento reconocido por
-                    la calidad, presentación y sabor de nuestros
-                    productos, logrando crecer y llegar a nuevos clientes.
-                </p>
-            </div>
-
-            <div class="tarjeta">
-                <div class="icono">💗</div>
-                <h3>Valores</h3>
-                <p>
-                    Responsabilidad, compromiso, higiene,
-                    creatividad, respeto y pasión por lo que hacemos.
-                </p>
-            </div>
-
-        </div>
-
-        <div class="tarjeta" style="margin-top:30px">
-            <h3>Objetivo general</h3>
-            <p>
-                Desarrollar un emprendimiento dedicado a la
-                producción y venta de fresas con crema y postres,
-                buscando ofrecer productos de calidad,
-                generar ingresos y satisfacer a nuestros clientes.
-            </p>
-        </div>
-
-        <div class="tarjeta" style="margin-top:20px">
-            <h3>Objetivos específicos</h3>
-            <p>
-                • Preparar productos con ingredientes frescos.<br>
-                • Ofrecer variedad de sabores y presentaciones.<br>
-                • Brindar una buena atención al cliente.<br>
-                • Promocionar los productos en redes sociales.<br>
-                • Obtener ganancias y fortalecer el emprendimiento.
-            </p>
-        </div>
-
+    <div class="valores">
+      <div class="valor">♡ Amor</div>
+      <div class="valor">♡ Calidad</div>
+      <div class="valor">♡ Creatividad</div>
     </div>
-</section>
+  </section>
 
-<!-- CONTACTO -->
-<section id="contacto" class="pagina">
-    <div class="contenedor">
+  <section class="contacto" id="contacto">
+    <h2 class="titulo">¡Haz tu pedido!</h2>
+    <p>
+      ¿Tienes una celebración o simplemente quieres algo delicioso?
+      <br>
+      Estamos listos para endulzar tus momentos especiales.
+    </p>
 
-        <h2>Haz tu Pedido 💌</h2>
+    <a class="btn"
+       href="https://wa.me/57TU_NUMERO"
+       target="_blank">
+       Pedir por WhatsApp
+    </a>
+    <p>¡Gracias por visitar Dulce Encanto! ♡</p>
+  </section>
 
-        <p>
-            ¿Se te antojó algo dulce?
-            Escríbenos y realiza tu pedido.
-        </p>
-
-        <form onsubmit="realizarPedido(event)">
-
-            <input
-                type="text"
-                id="nombre"
-                placeholder="Tu nombre completo"
-                required
-            >
-
-            <input
-                type="tel"
-                id="telefono"
-                placeholder="Tu número de teléfono"
-                required
-            >
-
-            <select id="producto" required>
-                <option value="">Selecciona tu producto</option>
-
-                <optgroup label="Fresas con crema">
-                    <option>Fresas con crema tradicional</option>
-                    <option>Fresas con Milo</option>
-                    <option>Fresas con Oreo</option>
-                    <option>Fresas con chocolate</option>
-                </optgroup>
-
-                <optgroup label="Postres">
-                    <option>Postre tres leches</option>
-                    <option>Postre de Oreo</option>
-                    <option>Postre de chocolate</option>
-                    <option>Postre de maracuyá</option>
-                    <option>Postre napoleón</option>
-                    <option>Postre de fresa</option>
-                </optgroup>
-
-                <optgroup label="Copas dulces">
-                    <option>Copa de fresas</option>
-                    <option>Copa Oreo</option>
-                    <option>Copa de brownie</option>
-                    <option>Copa especial de la casa</option>
-                </optgroup>
-
-                <optgroup label="Mini postres">
-                    <option>Mini tres leches</option>
-                    <option>Mini cheesecake</option>
-                    <option>Mini mousse de chocolate</option>
-                    <option>Mini mousse de maracuyá</option>
-                    <option>Mini postre de Oreo</option>
-                </optgroup>
-
-                <optgroup label="Delicias adicionales">
-                    <option>Brownies</option>
-                    <option>Galletas dulces</option>
-                    <option>Fresas cubiertas</option>
-                    <option>Toppings adicionales</option>
-                </optgroup>
-
-            </select>
-
-            <input
-                type="number"
-                id="cantidad"
-                placeholder="Cantidad"
-                min="1"
-                required
-            >
-
-            <textarea
-                id="mensaje"
-                placeholder="Información adicional"
-            ></textarea>
-
-            <button type="submit" class="btn">
-                Enviar pedido por WhatsApp
-            </button>
-
-        </form>
-    </div>
-</section>
-
-<footer>
-    <p>🍓 Dulce Tentación 🍓</p>
-    <p>Endulzamos tus momentos especiales.</p>
-    <p>©️ 2026 Todos los derechos reservados.</p>
-</footer>
-
-<script>
-
-function mostrar(pagina) {
-
-    let secciones = document.querySelectorAll(".pagina");
-
-    secciones.forEach(function(seccion) {
-        seccion.classList.remove("activa");
-    });
-
-    document.getElementById(pagina).classList.add("activa");
-
-    window.scrollTo(0, 0);
-}
-
-function realizarPedido(event) {
-
-    event.preventDefault();
-
-    let nombre = document.getElementById("nombre").value;
-    let telefono = document.getElementById("telefono").value;
-    let producto = document.getElementById("producto").value;
-    let cantidad = document.getElementById("cantidad").value;
-    let mensaje = document.getElementById("mensaje").value;
-
-    let texto = "Hola, soy " + nombre +
-    ". Mi teléfono es " + telefono +
-    ". Quiero pedir: " + producto +
-    ". Cantidad: " + cantidad +
-    ". Información adicional: " + mensaje;
-
-    // REEMPLAZA ESTE NÚMERO POR TU WHATSAPP
-    let numero = "573000000000";
-
-    window.open(
-        "https://wa.me/" + numero +
-        "?text=" + encodeURIComponent(texto),
-        "_blank"
-    );
-}
-
-</script>
+  <footer>
+    <h3>Dulce Encanto ♡</h3>
+    <p>Endulzando momentos especiales.</p>
+    <p>© 2026 Dulce Encanto - Todos los derechos reservados.</p>
+  </footer>
 
 </body>
 </html>
-
-<!-- GALERÍA DE IMÁGENES -->
-
-<section id="galeria" class="pagina">
-
-    <div class="contenedor">
-
-        <h2>Nuestra Galería 🍓</h2>
-
-        <div class="tarjetas">
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/4ddd568f-0fa7-49e6-9b76-bc7b0927f041" alt="Fresas con crema">
-
-                <h3>Fresas con crema</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/0278008e-e79c-4d5f-b417-5541786f457b" alt="Fresas con Milo">
-
-                <h3>Fresas con Milo</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/9a114a8e-6fb1-4564-8dc6-3adfae13447b" alt="Fresas con Oreo">
-
-                <h3>Fresas con Oreo</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/98eca716-4df6-49bf-9be0-5dc2dfd1a98e" alt="Fresas con chocolate">
-
-                <h3>Fresas con chocolate</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/309dba4d-b980-4f54-91ef-a88c21b19c48" alt="Postre tres leches">
-
-                <h3>Postre tres leches</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/e2d0476a-db1e-42eb-a1de-f276b3ac397d" alt="Postre Oreo">
-
-                <h3>Postre de Oreo</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/2948ab66-9cd2-4723-a7b3-8f1236d5ba1b" alt="Postre chocolate">
-
-                <h3>Postre de chocolate</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/b67ee6cf-43c5-4cc9-a384-76e92dc4cff5" alt="Postre maracuyá">
-
-                <h3>Postre de maracuyá</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/ac9f13ef-dbd6-4688-a1ba-efe000246168" alt="Postre napoleón">
-
-                <h3>Postre napoleón</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="blob:https://web.whatsapp.com/71b316d5-b520-4498-928c-1d749552cac3" alt="Postre fresa">
-
-                <h3>Postre de fresa</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="imagenes/copa-fresas.jpg" alt="Copa de fresas">
-
-                <h3>Copa de fresas</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="imagenes/copa-oreo.jpg" alt="Copa Oreo">
-
-                <h3>Copa Oreo</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="imagenes/copa-brownie.jpg" alt="Copa brownie">
-
-                <h3>Copa de brownie</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="imagenes/copa-especial.jpg" alt="Copa especial">
-
-                <h3>Copa especial</h3>
-
-            </div>
-
-            <div class="tarjeta">
-
-                <img src="imagenes/mini-postres.jpg" alt="Mini postres"
-
-            </section>
-
-<style>
-
-.tarjetas {
-
-    display: grid;
-
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-
-    gap: 22px;
-
-    margin-top: 30px;
-
-}
-
-.tarjeta {
-
-    background: white;
-
-    padding: 15px;
-
-    border-radius: 18px;
-
-    box-shadow: 0 4px 15px #00000012;
-
-    border: 1px solid #f7e1e6;
-
-}
-
-.tarjeta img {
-
-    width: 100%;
-
-    height: 220px;
-
-    object-fit: cover;
-
-    border-radius: 14px;
-
-    margin-bottom: 15px;
-
-    display: block;
-
-}
-
-.tarjeta h3 {
-
-    color: #bd405c;
-
-    margin-bottom: 10px;
-
-}
-
-</style>
